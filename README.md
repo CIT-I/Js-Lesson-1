@@ -39,6 +39,6 @@ Watch the Functions & Types of Functions chapters of this video: [Functions + Ty
 
 ## 1.4 Application
 
-Create a function - `area` with a parameter - `radius`, that logs the area of a circle (πr^2). Keep in mind the π is a constant (3.14).
+Create a function - `area` with a parameter - `radius`, that logs the area of a circle (πr^2). Keep in mind that π is a constant (3.14).
 
 Try creating a function in a Mad Libs style that uses the function's arguments to fill in the blanks of a story. Feel free to find a template to use.
